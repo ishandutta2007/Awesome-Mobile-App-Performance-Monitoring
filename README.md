@@ -5,7 +5,7 @@
 <p align="center">
   <a href="https://github.com/ishandutta2007/Awesome-Awesome-Awesome"><img src="https://img.shields.io/badge/Awesome-%E2%9C%94-blueviolet?style=flat-square&logo=github" alt="Awesome"/></a>
   <a href="https://discord.gg/jc4xtF58Ve"><img src="https://img.shields.io/badge/Discord-5865F2?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
-  <a href="https://github.com/ishandutta2007/Awesome-Mobile-App-Performance-Monitoring/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Mobile-App-Performance-Monitoring?style=flat-square&color=gold" alt="GitHub stars"/></a>
+  <a href="https://github.com/ishandutta2007/Awesome-Mobile-App-Performance-Monitoring/stargazers"><img src="https://img.shields.io/github/stars/ishandutta2007/Awesome-Mobile-App-Performance-Monitoring?style=flat-square&color=gold" alt="GitHub_Stars"/></a>
   <a href="https://github.com/ishandutta2007/Awesome-Mobile-App-Performance-Monitoring/commits/main"><img src="https://img.shields.io/github/last-commit/ishandutta2007/Awesome-Mobile-App-Performance-Monitoring?style=flat-square&color=blue" alt="Last commit"/></a>
   <a href="https://github.com/ishandutta2007"><img alt="GitHub followers" src="https://img.shields.io/github/followers/ishandutta2007?label=Follow" /></a>
 </p>
@@ -59,69 +59,69 @@ The global Application Performance Monitoring (APM) and mobile observability mar
 
 ## 🛠️ Open-Source GitHub Projects
 
-*Sorted by GitHub star count (descending).*
+*Sorted by GitHub Stars_Count (descending).*
 
-- **[Sentry (`getsentry/sentry`)](https://github.com/getsentry/sentry)** [![GitHub stars](https://img.shields.io/github/stars/getsentry/sentry?style=social&color=white)](https://github.com/getsentry/sentry/stargazers)  
+- **[Sentry (`getsentry/sentry`)](https://github.com/getsentry/sentry)** [![GitHub_Stars](https://img.shields.io/github/stars/getsentry/sentry?style=social&color=white)](https://github.com/getsentry/sentry/stargazers)  
   Open-source error tracking and mobile APM platform paired with open-source Android, iOS, React Native, and Flutter SDKs for transaction profiling and crash symbolication.
 
-- **[SigNoz (`SigNoz/signoz`)](https://github.com/SigNoz/signoz)** [![GitHub stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
+- **[SigNoz (`SigNoz/signoz`)](https://github.com/SigNoz/signoz)** [![GitHub_Stars](https://img.shields.io/github/stars/SigNoz/signoz?style=social&color=white)](https://github.com/SigNoz/signoz/stargazers)  
   OpenTelemetry-native APM backend ingesting OTLP traces, metrics, and logs from `opentelemetry-android` and `opentelemetry-swift` into ClickHouse for mobile-to-backend tracing.
 
-- **[LeakCanary (`square/leakcanary`)](https://github.com/square/leakcanary)** [![GitHub stars](https://img.shields.io/github/stars/square/leakcanary?style=social&color=white)](https://github.com/square/leakcanary/stargazers)  
+- **[LeakCanary (`square/leakcanary`)](https://github.com/square/leakcanary)** [![GitHub_Stars](https://img.shields.io/github/stars/square/leakcanary?style=social&color=white)](https://github.com/square/leakcanary/stargazers)  
   Industry-standard open-source memory leak detection library for Android automatically capturing and analyzing heap dumps during development and QA.
 
-- **[OpenObserve (`openobserve/openobserve`)](https://github.com/openobserve/openobserve)** [![GitHub stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
+- **[OpenObserve (`openobserve/openobserve`)](https://github.com/openobserve/openobserve)** [![GitHub_Stars](https://img.shields.io/github/stars/openobserve/openobserve?style=social&color=white)](https://github.com/openobserve/openobserve/stargazers)  
   High-performance open-source observability platform featuring native Android, iOS, and React Native RUM/APM SDKs with session replay and Parquet/S3 storage.
 
-- **[DoKit / DoraemonKit (`didi/DoKit`)](https://github.com/didi/DoKit)** [![GitHub stars](https://img.shields.io/github/stars/didi/DoKit?style=social&color=white)](https://github.com/didi/DoKit/stargazers)  
+- **[DoKit / DoraemonKit (`didi/DoKit`)](https://github.com/didi/DoKit)** [![GitHub_Stars](https://img.shields.io/github/stars/didi/DoKit?style=social&color=white)](https://github.com/didi/DoKit/stargazers)  
   Open-source in-app mobile performance and debugging toolkit for iOS, Android, and Flutter displaying real-time FPS, CPU, RAM, network latency, and UI inspector overlays.
 
-- **[Flipper (`facebook/flipper`)](https://github.com/facebook/flipper)** [![GitHub stars](https://img.shields.io/github/stars/facebook/flipper?style=social&color=white)](https://github.com/facebook/flipper/stargazers)  
+- **[Flipper (`facebook/flipper`)](https://github.com/facebook/flipper)** [![GitHub_Stars](https://img.shields.io/github/stars/facebook/flipper?style=social&color=white)](https://github.com/facebook/flipper/stargazers)  
   Extensible desktop-to-mobile profiling of layout hierarchies, network latency, and React Native/Android performance.
 
-- **[Matrix (`Tencent/matrix`)](https://github.com/Tencent/matrix)** [![GitHub stars](https://img.shields.io/github/stars/Tencent/matrix?style=social&color=white)](https://github.com/Tencent/matrix/stargazers)  
+- **[Matrix (`Tencent/matrix`)](https://github.com/Tencent/matrix)** [![GitHub_Stars](https://img.shields.io/github/stars/Tencent/matrix?style=social&color=white)](https://github.com/Tencent/matrix/stargazers)  
   Production-grade open-source APM suite by Tencent for Android and iOS detecting UI jank, frame drops, ANRs, memory leaks, SQLite bottlenecks, and APK bloat.
 
-- **[Perfetto (`google/perfetto`)](https://github.com/google/perfetto)** [![GitHub stars](https://img.shields.io/github/stars/google/perfetto?style=social&color=white)](https://github.com/google/perfetto/stargazers)  
+- **[Perfetto (`google/perfetto`)](https://github.com/google/perfetto)** [![GitHub_Stars](https://img.shields.io/github/stars/google/perfetto?style=social&color=white)](https://github.com/google/perfetto/stargazers)  
   Open-source system-wide profiling and trace analysis suite for Android and Linux diagnosing CPU scheduling, main-thread UI stalls, GPU frame rendering, and memory usage.
 
-- **[ACRA (`ACRA/acra`)](https://github.com/ACRA/acra)** [![GitHub stars](https://img.shields.io/github/stars/ACRA/acra?style=social&color=white)](https://github.com/ACRA/acra/stargazers)  
+- **[ACRA (`ACRA/acra`)](https://github.com/ACRA/acra)** [![GitHub_Stars](https://img.shields.io/github/stars/ACRA/acra?style=social&color=white)](https://github.com/ACRA/acra/stargazers)  
   Mature self-hosted Android crash report collection with customizable backend receivers (Acrarium).
 
-- **[AndroidX Benchmark (`androidx/androidx`)](https://github.com/androidx/androidx)** [![GitHub stars](https://img.shields.io/github/stars/androidx/androidx?style=social&color=white)](https://github.com/androidx/androidx/stargazers)  
+- **[AndroidX Benchmark (`androidx/androidx`)](https://github.com/androidx/androidx)** [![GitHub_Stars](https://img.shields.io/github/stars/androidx/androidx?style=social&color=white)](https://github.com/androidx/androidx/stargazers)  
   Official open-source Jetpack Macrobenchmark and Microbenchmark libraries for measuring and preventing regressions in Android app startup time and scroll frame timing.
 
-- **[MLeaksFinder (`Tencent/MLeaksFinder`)](https://github.com/Tencent/MLeaksFinder)** [![GitHub stars](https://img.shields.io/github/stars/Tencent/MLeaksFinder?style=social&color=white)](https://github.com/Tencent/MLeaksFinder/stargazers)  
+- **[MLeaksFinder (`Tencent/MLeaksFinder`)](https://github.com/Tencent/MLeaksFinder)** [![GitHub_Stars](https://img.shields.io/github/stars/Tencent/MLeaksFinder?style=social&color=white)](https://github.com/Tencent/MLeaksFinder/stargazers)  
   Open-source iOS Objective-C/Swift memory leak detection library identifying leaked `UIViewController`s and views at runtime without manual Instruments profiling.
 
-- **[Chucker (`ChuckerTeam/chucker`)](https://github.com/ChuckerTeam/chucker)** [![GitHub stars](https://img.shields.io/github/stars/ChuckerTeam/chucker?style=social&color=white)](https://github.com/ChuckerTeam/chucker/stargazers)  
+- **[Chucker (`ChuckerTeam/chucker`)](https://github.com/ChuckerTeam/chucker)** [![GitHub_Stars](https://img.shields.io/github/stars/ChuckerTeam/chucker?style=social&color=white)](https://github.com/ChuckerTeam/chucker/stargazers)  
   On-device Android HTTP(S) payload and API latency inspection on OkHttp/Retrofit clients.
 
-- **[KSCrash (`kstenerud/KSCrash`)](https://github.com/kstenerud/KSCrash)** [![GitHub stars](https://img.shields.io/github/stars/kstenerud/KSCrash?style=social&color=white)](https://github.com/kstenerud/KSCrash/stargazers)  
+- **[KSCrash (`kstenerud/KSCrash`)](https://github.com/kstenerud/KSCrash)** [![GitHub_Stars](https://img.shields.io/github/stars/kstenerud/KSCrash?style=social&color=white)](https://github.com/kstenerud/KSCrash/stargazers)  
   Comprehensive open-source iOS/Apple crash and OOM diagnostic framework handling Mach exceptions, signals, C++ exceptions, and zombie objects.
 
-- **[xCrash (`iqiyi/xCrash`)](https://github.com/iqiyi/xCrash)** [![GitHub stars](https://img.shields.io/github/stars/iqiyi/xCrash?style=social&color=white)](https://github.com/iqiyi/xCrash/stargazers)  
+- **[xCrash (`iqiyi/xCrash`)](https://github.com/iqiyi/xCrash)** [![GitHub_Stars](https://img.shields.io/github/stars/iqiyi/xCrash?style=social&color=white)](https://github.com/iqiyi/xCrash/stargazers)  
   Battle-tested open-source Android crash and ANR reporting library capturing Java exceptions, native C/C++ crashes, and ANR traces reliably even under OOM conditions.
 
-- **[FBMemoryProfiler (`facebook/FBMemoryProfiler`)](https://github.com/facebook/FBMemoryProfiler)** [![GitHub stars](https://img.shields.io/github/stars/facebook/FBMemoryProfiler?style=social&color=white)](https://github.com/facebook/FBMemoryProfiler/stargazers)  
+- **[FBMemoryProfiler (`facebook/FBMemoryProfiler`)](https://github.com/facebook/FBMemoryProfiler)** [![GitHub_Stars](https://img.shields.io/github/stars/facebook/FBMemoryProfiler?style=social&color=white)](https://github.com/facebook/FBMemoryProfiler/stargazers)  
   Open-source iOS library for profiling memory allocations and detecting retain cycles at runtime.
 
-- **[PLCrashReporter (`microsoft/plcrashreporter`)](https://github.com/microsoft/plcrashreporter)** [![GitHub stars](https://img.shields.io/github/stars/microsoft/plcrashreporter?style=social&color=white)](https://github.com/microsoft/plcrashreporter/stargazers)  
+- **[PLCrashReporter (`microsoft/plcrashreporter`)](https://github.com/microsoft/plcrashreporter)** [![GitHub_Stars](https://img.shields.io/github/stars/microsoft/plcrashreporter?style=social&color=white)](https://github.com/microsoft/plcrashreporter/stargazers)  
   MIT-licensed in-process crash reporting engine for iOS, macOS, and tvOS powering leading commercial and self-hosted Apple crash analytics SDKs.
 
-- **[Flashlight (`bamlab/flashlight`)](https://github.com/bamlab/flashlight)** [![GitHub stars](https://img.shields.io/github/stars/bamlab/flashlight?style=social&color=white)](https://github.com/bamlab/flashlight/stargazers)  
+- **[Flashlight (`bamlab/flashlight`)](https://github.com/bamlab/flashlight)** [![GitHub_Stars](https://img.shields.io/github/stars/bamlab/flashlight?style=social&color=white)](https://github.com/bamlab/flashlight/stargazers)  
   Automated Lighthouse-style FPS, CPU, and RAM performance scoring on Android and React Native apps.
 
-- **[Measure (`measure-sh/measure`)](https://github.com/measure-sh/measure)** [![GitHub stars](https://img.shields.io/github/stars/measure-sh/measure?style=social&color=white)](https://github.com/measure-sh/measure/stargazers)  
+- **[Measure (`measure-sh/measure`)](https://github.com/measure-sh/measure)** [![GitHub_Stars](https://img.shields.io/github/stars/measure-sh/measure?style=social&color=white)](https://github.com/measure-sh/measure/stargazers)  
   Apache 2.0 open-source mobile APM and crash monitoring platform for Android, iOS, Flutter, and React Native featuring adaptive capture, cold/warm start traces, ANRs, and MCP AI debugging.
 
-- **[OpenTelemetry Swift (`open-telemetry/opentelemetry-swift`)](https://github.com/open-telemetry/opentelemetry-swift)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-swift?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-swift/stargazers)  
+- **[OpenTelemetry Swift (`open-telemetry/opentelemetry-swift`)](https://github.com/open-telemetry/opentelemetry-swift)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-swift?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-swift/stargazers)  
   Official CNCF OpenTelemetry SDK for iOS, iPadOS, and tvOS capturing UIKit/SwiftUI view lifecycles, `URLSession` latency spans, and OTLP performance telemetry.
 
-- **[OpenTelemetry Android (`open-telemetry/opentelemetry-android`)](https://github.com/open-telemetry/opentelemetry-android)** [![GitHub stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-android?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-android/stargazers)  
+- **[OpenTelemetry Android (`open-telemetry/opentelemetry-android`)](https://github.com/open-telemetry/opentelemetry-android)** [![GitHub_Stars](https://img.shields.io/github/stars/open-telemetry/opentelemetry-android?style=social&color=white)](https://github.com/open-telemetry/opentelemetry-android/stargazers)  
   Official CNCF OpenTelemetry mobile SDK automatically instrumenting Android app startup, slow/frozen frame rendering, Activity/Fragment lifecycles, crashes, and ANRs.
 
-- **[Grafana Faro & Mobile O11y Demo (`grafana/mobile-o11y-demo`)](https://github.com/grafana/mobile-o11y-demo)** [![GitHub stars](https://img.shields.io/github/stars/grafana/mobile-o11y-demo?style=social&color=white)](https://github.com/grafana/mobile-o11y-demo/stargazers)  
+- **[Grafana Faro & Mobile O11y Demo (`grafana/mobile-o11y-demo`)](https://github.com/grafana/mobile-o11y-demo)** [![GitHub_Stars](https://img.shields.io/github/stars/grafana/mobile-o11y-demo?style=social&color=white)](https://github.com/grafana/mobile-o11y-demo/stargazers)  
   Reference architecture connecting native Android and iOS OpenTelemetry performance spans into Grafana Tempo and Loki.
 
 - **[GlitchTip (`glitchtip/glitchtip-backend`)](https://gitlab.com/glitchtip/glitchtip-backend)** *(GitLab)*  
